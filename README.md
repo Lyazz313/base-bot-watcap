@@ -54,17 +54,6 @@ Founder & CEO
 
 ---
 
-# 🤝 Special Thanks
-
-### 💠 Base Provider
-
-> **Ditss**
->
-> **Asuma MD Developer**
-
-Terima kasih telah menyediakan base yang menjadi pondasi pengembangan Kayoko Multiverse.
-
----
 
 # 📢 Official Channel
 
@@ -90,7 +79,7 @@ https://tiktok.com/@piuciyu
 
 ## 📸 Instagram
 
-https://instagram.com/yui_risu67
+https://instagram.com/saoa
 
 ---
 
@@ -98,10 +87,7 @@ https://instagram.com/yui_risu67
 
 | 👤 Team | 📱 WhatsApp |
 |:-------|:-----------|
-| 💜 alyadziru | **6285973056944** |
-| 💙 Nexiro | **6282142642729** |
-| 💜 RyuZen | **628811147684** |
-| 💙 Sakata | **6289508070064** |
+| 💜 alyadziru | **6285973056944** ||
 
 ---
 
