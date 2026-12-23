@@ -1,0 +1,18 @@
+{
+  "autobio": false,
+  "respon": false,
+  "onlyRegister": false,
+  "anticall": false,
+  "autoblok212": true,
+  "autoread": true,
+  "autotyping": false,
+  "autosholat": true,
+  "gconly": true,
+  "pconly": false,
+  "multiprefix": true,
+  "noprefix": false,
+  "prefixset": "",
+  "similarity": true,
+  "autoenergy": true,
+  "antispam": false
+}
