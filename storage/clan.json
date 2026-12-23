@@ -1,0 +1,160 @@
+{
+  "clans": {
+    "x6w1kc": {
+      "id": "x6w1kc",
+      "name": "XiaZira Floryn",
+      "owner": "6285973056944@s.whatsapp.net",
+      "members": [
+        "6285973056944@s.whatsapp.net"
+      ],
+      "resources": {
+        "wood": 239,
+        "iron": 60,
+        "diamond": 49,
+        "rock": 127,
+        "coal": 41,
+        "string": 560,
+        "apple": 0,
+        "berry": 0,
+        "meat": 0,
+        "bone": 0,
+        "feather": 0,
+        "skin": 0,
+        "fang": 0,
+        "mango": 0,
+        "banana": 0,
+        "grape": 0
+      },
+      "artifacts": {
+        "grimoire": 0,
+        "scepter": 0,
+        "crown": 0,
+        "gemstone": 0,
+        "cloak": 0,
+        "spear": 0
+      },
+      "defenseLevel": 1,
+      "attackLevel": 1,
+      "exp": 73,
+      "level": 2,
+      "aegis": 50,
+      "basics": 25,
+      "activityLog": [
+        {
+          "message": "Clan \"fii x neechann\" dibuat sama Kayoko_Multiverse 🌿.",
+          "timestamp": 1753441833192
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nebang.",
+          "timestamp": 1753441850179
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nambang di Hutan",
+          "timestamp": 1753441866473
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nambang di Hutan",
+          "timestamp": 1753505853412
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nebang.",
+          "timestamp": 1753507310811
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nebang.",
+          "timestamp": 1753524063163
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan jelajah.",
+          "timestamp": 1753524064320
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 mengubah privasi clan menjadi ON (Private)",
+          "timestamp": 1753524129769
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nebang.",
+          "timestamp": 1753539358787
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nambang di Hutan",
+          "timestamp": 1753539359937
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nebang.",
+          "timestamp": 1753836514685
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan jelajah.",
+          "timestamp": 1753836515473
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nambang di Hutan",
+          "timestamp": 1753836516965
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nebang.",
+          "timestamp": 1753850583930
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan jelajah.",
+          "timestamp": 1753850584123
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nambang di Hutan",
+          "timestamp": 1753850584771
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nebang.",
+          "timestamp": 1753876473525
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan jelajah.",
+          "timestamp": 1753876475689
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nambang di Tambang Besi",
+          "timestamp": 1753876486597
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nambang di Hutan",
+          "timestamp": 1754091107882
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan nebang.",
+          "timestamp": 1754091108964
+        },
+        {
+          "message": "Kayoko_Multiverse 🌿 melakukan jelajah.",
+          "timestamp": 1754091300737
+        }
+      ],
+      "settings": {
+        "approval": true
+      },
+      "bank": 2874,
+      "profile": null,
+      "officers": [],
+      "transferHistory": {},
+      "alliances": [],
+      "pendingAlliances": [],
+      "pendingMembers": [],
+      "isRaiding": false,
+      "raidMonster": null,
+      "raidPeriod": 0,
+      "raidAllies": [],
+      "lastRaid": 0,
+      "season": 2,
+      "seasonStart": 1752019200000,
+      "memberCooldownsV2": {
+        "6285973056944@s.whatsapp.net": 1754091108957
+      },
+      "memberCooldowns": {
+        "6285973056944@s.whatsapp.net": 1754091300732
+      }
+    }
+  },
+  "members": {
+    "6285973056944@s.whatsapp.net": "x6w1kc"
+  }
+}
